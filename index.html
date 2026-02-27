@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EuroFix Cleaning & Refurbish</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+}
+</script>
+<script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<style>
+:root{
+    --blue:#0B3C5D;
+    --yellow:#FFD700;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:white;
+    color:black;
+}
+
+header{
+    background:var(--blue);
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:var(--yellow);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:var(--yellow);
+}
+
+section{
+    padding:80px 8%;
+}
+
+.section-yellow{
+    background:var(--yellow);
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.grid img{
+    width:100%;
+    border-radius:12px;
+}
+
+.button{
+    background:var(--blue);
+    color:white;
+    padding:12px 20px;
+    border-radius:6px;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:20px;
+}
+
+footer{
+    background:black;
+    color:white;
+    padding:60px 8%;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+footer h4{
+    color:var(--yellow);
+    margin-bottom:15px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    margin-bottom:8px;
+}
+
+footer a:hover{
+    color:var(--yellow);
+}
+
+@media(max-width:900px){
+    .grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">EuroFix</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="deep-cleaning.html">Cleaning</a></li>
+<li><a href="#">Renovation</a></li>
+<li><a href="#">Maintenance</a></li>
+</ul>
+</nav>
+</header>
+
+<div id="google_translate_element" style="text-align:right;padding:10px 8%;"></div>
+
+<section class="section-yellow">
+<h1>Professional Cleaning & Refurbishment Solutions</h1>
+<p>EuroFix Cleaning & Refurbish is an international property services company delivering high-quality cleaning, maintenance, and refurbishment solutions across residential and commercial environments.</p>
+<p>Our mission is to provide reliable, safe and high-standard services that increase property value and ensure hygiene excellence.</p>
+
+<a href="deep-cleaning.html" class="button">Explore Services</a>
+
+<div class="grid" style="margin-top:50px;">
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+<img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+</div>
+
+</section>
+
+<footer>
+<div class="footer-grid">
+
+<div>
+<h4>Explore</h4>
+<a href="index.html">Home</a>
+<a href="deep-cleaning.html">Deep Cleaning</a>
+</div>
+
+<div>
+<h4>Contact Us</h4>
+<a href="mailto:eurofixarias3@gmail.com">eurofixarias3@gmail.com</a>
+<a href="tel:+447881807595">+44 07881 807595</a>
+<p>London, United Kingdom</p>
+</div>
+
+</div>
+</footer>
+
+</body>
+</html>
