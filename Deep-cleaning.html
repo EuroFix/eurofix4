@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deep Cleaning | EuroFix</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+    --blue:#0B3C5D;
+    --yellow:#FFD700;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:white;
+    color:black;
+}
+
+header{
+    background:var(--blue);
+    color:white;
+    padding:15px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:700;
+    color:var(--yellow);
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    text-decoration:none;
+    color:white;
+}
+
+section{
+    padding:80px 8%;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    align-items:center;
+}
+
+.grid img{
+    width:100%;
+    border-radius:12px;
+}
+
+.button{
+    background:var(--blue);
+    color:white;
+    padding:12px 20px;
+    border-radius:6px;
+    text-decoration:none;
+    display:inline-block;
+    margin-top:20px;
+}
+
+@media(max-width:900px){
+    .grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">EuroFix</div>
+<nav>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="deep-cleaning.html">Cleaning</a></li>
+</ul>
+</nav>
+</header>
+
+<section>
+
+<h1>Professional Deep Cleaning Services</h1>
+
+<p>Our Deep Cleaning service ensures every corner of your property is professionally cleaned and sanitised to the highest standards.</p>
+
+<div class="grid" style="margin-top:50px;">
+
+<div>
+<h2>What We Include:</h2>
+<ul style="margin-top:20px; line-height:1.8;">
+<li>Full Kitchen Deep Clean</li>
+<li>Bathroom Descaling & Sanitisation</li>
+<li>Carpet & Upholstery Cleaning</li>
+<li>Floor Scrubbing & Polishing</li>
+<li>Window & Glass Cleaning</li>
+<li>Post-Construction Cleaning</li>
+</ul>
+
+<a href="index.html" class="button">Back to Home</a>
+</div>
+
+<div>
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
